@@ -1,5 +1,7 @@
 Pranoti Shende
 
-Assignment 1
-
+Git:
 https://github.com/pranoti844/DA_pranotishende.git
+
+Tablue:
+ https://public.tableau.com/app/profile/pranoti.shende/vizzes
